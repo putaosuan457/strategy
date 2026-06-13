@@ -1,0 +1,4 @@
+gcloud run jobs deploy data-pipeline-job   --source .   --region=asia-northeast1   --command python   --args data_pipeline/main.py  
+
+
+python -m data_pipeline.main

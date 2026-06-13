@@ -1,0 +1,10 @@
+gunicorn
+google-api-python-client
+google-auth
+google-auth-httplib2
+yahooquery
+requests
+pandas
+yagmail
+pandas-market-calendars
+yfinance

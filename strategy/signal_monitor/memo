@@ -1,0 +1,4 @@
+gcloud run jobs deploy signal-monitor-job   --source .   --region=asia-northeast1   --command python   --args signal_monitor/main.py  
+
+
+python -m signal_monitor.main
